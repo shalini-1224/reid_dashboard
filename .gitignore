@@ -1,0 +1,17 @@
+# Dependencies — regenerated with: npm install
+node_modules/
+
+# Build output — regenerated with: npm run build
+dist/
+
+# Vercel deployment config — teammate will link their own account
+.vercel/
+.codex
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
