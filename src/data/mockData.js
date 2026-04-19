@@ -3,7 +3,7 @@
 export const feedItems = [
   {
     id: 1,
-    title: "Lodhaaaa acquires 12-acre plot in BKC for ₹2,400 Cr",
+    title: "Lodha acquires 12-acre plot in BKC for ₹2,400 Cr",
     summary:
       "Lodha Group has secured a prime 12-acre land parcel in Bandra-Kurla Complex through a competitive auction, marking one of the largest land deals in Mumbai this year. The site is earmarked for a mixed-use commercial and luxury residential development.",
     category: "Land Deal",
